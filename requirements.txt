@@ -1,0 +1,8 @@
+rfdetr
+opencv-python
+supervision
+pillow
+requests
+numpy
+torch
+torchvision
